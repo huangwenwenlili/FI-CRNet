@@ -4,8 +4,8 @@ Pengchen Lei, Xiaomeng Xin, Xuena Qiu, Wenli Huang, Yang Wu, and Ye Deng, "FI-CR
 
 <!-- <!-- #### 🔥🔥🔥 News -->
 
-- **2025-08-25:** Readme and config are released. 🎊🎊🎊 
-- pending 1:** DVPNet Network. 🎊🎊🎊 
+- **2026-05-06:** Readme and scripts are released. 🎊🎊🎊 
+- pending 1:** FI-CRNet Network. 🎊🎊🎊 
 - pending 2:** pretrain-models. 🎊🎊🎊 
 
 ---
