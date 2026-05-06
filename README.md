@@ -1,4 +1,4 @@
-# DVPNet: FI-CRNet: Frequency Interaction for Cloud Removal in Remote Sensing Images
+# FI-CRNet: Frequency Interaction for Cloud Removal in Remote Sensing Images
 
 Pengchen Lei, Xiaomeng Xin, Xuena Qiu, Wenli Huang, Yang Wu, and Ye Deng, "FI-CRNet: Frequency Interaction for Cloud Removal in Remote Sensing Images", 2026
 
